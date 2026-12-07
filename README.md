@@ -1,126 +1,171 @@
 # Vinícius Krolow
-**Senior Software Engineer / Product Engineer**
+**Senior / Staff Product Engineer**
 
-Florianópolis, Brazil | Remote | Open to international teams
-
-Email: krolow@gmail.com  
-LinkedIn: linkedin.com/in/krolow  
-GitHub: github.com/krolow  
-Website: krolow.com.br
-
----
+Florianópolis, Brazil | Remote  
+krolow@gmail.com  
+[LinkedIn](https://linkedin.com/in/krolow) · [GitHub](https://github.com/krolow) · [Website](https://krolow.com.br)
 
 ## Professional Summary
 
-Senior software engineer and product engineer with 20+ years of experience turning unclear business problems into working software. Strongest where engineering is connected to product, customers, revenue, and execution: what to build, why it matters, which trade-offs are acceptable, and how to ship without creating unnecessary long-term debt.
+Senior Product Engineer with 20+ years of experience building and shipping software across startups and B2B SaaS. Strong hands-on expertise in TypeScript, React, Node.js, and PostgreSQL.
 
-I started as a backend engineer and grew into full-stack as products needed end-to-end ownership: APIs, data models, performance, and the interfaces customers use. Hands-on full-stack experience across startups, SaaS, mobile, CRM, geolocation, internal tools, and data-heavy products. Recently applying practical AI product engineering through MyBud: LLM workflows that turn messy real-world activity into structured operational data, not generic chatbots. Comfortable in early-stage and fast-moving teams. Long experience working remotely with US and international teams.
+Previously the solo engineer behind BuildOps Growth and technical lead for CRM+. Founder of MyBud, an offline-first operations platform with LLM-powered workflows and IoT integrations.
 
-## Technical Stack
+Experienced in owning products from discovery to production, making pragmatic architectural decisions, and working autonomously within distributed international engineering teams.
 
-**Frontend:** React, Next.js, React Native, Expo, TypeScript, JavaScript, Redux, Apollo, SWR, TanStack Query, Zod, Tailwind, Material UI
+## Technical Skills
 
-**Backend:** Node.js, NestJS, Express, Hono, GraphQL, REST APIs, Ruby, PHP, Python, Go, Elixir, Rust
-
-**Data:** PostgreSQL, Prisma, Supabase, MySQL, MongoDB, Redis, Firebase, Cassandra
-
-**AI / Product Intelligence:** LLM-assisted workflows, prompt and system design, structured context, knowledge extraction, insight generation, sensor and media context modeling
-
-**Infrastructure / Quality:** AWS, Vercel, Cloudflare, Fly.io, Docker, Kubernetes, Jenkins, RabbitMQ, Elasticsearch, Traefik, CI/CD, Jest, Cypress, TDD
+- **Core:** TypeScript, JavaScript, React, Node.js, PostgreSQL, Prisma, GraphQL, REST APIs
+- **Frontend & Mobile:** Next.js, React Native, Expo, Redux, Apollo, TanStack Query, SWR, Zod, Tailwind, Material UI
+- **Backend:** NestJS, Express, Hono, Rust, Go, Python, Ruby, PHP, Elixir
+- **Applied AI:** LLM-powered workflows, prompt and system design, structured data extraction, contextual data modeling, multilingual processing, computer vision
+- **Data & Search:** PostgreSQL, Supabase, Elasticsearch, Redis, MongoDB, MySQL, Firebase, Cassandra
+- **Architecture:** Distributed systems, offline-first applications, local-first synchronization, real-time systems, microservices, IoT
+- **Infrastructure & Quality:** AWS, Cloudflare, Fly.io, Vercel, Docker, Kubernetes, RabbitMQ, Jenkins, CI/CD, Jest, Cypress, TDD
 
 ## Professional Experience
 
-### MyBud.app - Founder / Product Engineer
-**April 2024 - Present** | Florianópolis, Brazil | mybud.app
+### MyBud.app — Founder / Product Engineer
+**April 2024 – Present | Florianópolis, Brazil**
 
-Cultivation operations platform for growers, associations, and brands: plant history, activities, environment, product usage, media, protocols, and operational records in one structured system. Built alongside BuildOps employment.
+[mybud.app](https://mybud.app)
 
-- Owned product vision, software architecture, engineering execution, and go-to-market.
-- Shipped offline-first React Native + Expo app with Node.js, PostgreSQL/Supabase, and local-first sync.
-- Built LLM capture pipeline: voice and text become structured activities (watering, products, plants, notes) with domain context and multilingual grower language.
-- Turned fragmented workflows (notebooks, spreadsheets, WhatsApp, photos, sensors, manual routines) into structured operational data.
-- Extended into local IoT (device discovery/control and a Rust always-on grow-host) so equipment and sensor context sit next to cultivation history.
-- Iterating with beta users across mobile, data modeling, product design, and early partnerships.
+Cultivation operations platform connecting activities, environmental data, equipment, products, media, and operational history.
 
-### BuildOps - Software Engineer / Technical Lead
-**January 2024 - August 2025** | Remote
+- Owned product discovery, architecture, implementation, launch, and beta iteration, transforming fragmented operational workflows into a unified mobile SaaS platform.
+- Built and shipped an offline-first application with local-first synchronization, enabling users to capture and access operational data without relying on continuous connectivity.
+- Designed and implemented LLM-powered workflows that transform unstructured voice and text into structured operational activities using domain-specific context and multilingual inputs.
+- Designed contextual data models connecting activities, environmental measurements, products, media, and historical records, establishing the foundation for AI-powered product experiences.
+- Built a hardware-agnostic IoT integration layer with local device discovery, equipment monitoring and control, and an always-on Rust host.
+- Worked with beta users to refine product workflows, interface design, and technical decisions based on real operational needs.
 
-SaaS platform for commercial contractors. Growth and CRM+ initiatives.
+**Stack:** TypeScript, React Native, Expo, Node.js, PostgreSQL, Supabase, Rust, LLMs, IoT.
 
-- Solo engineer for BuildOps Growth: map-based lead discovery over property, permit, licensing, and geolocation data.
-- Turned large, fragmented datasets into usable product experiences for business development teams.
-- Owned execution from unclear requirements to shipped functionality.
-- After Growth, technical lead for CRM+: architecture, technical direction, team coordination, and engineering/product decision-making.
-- Connected lead discovery capabilities with sales workflows, accounts, opportunities, and CRM processes.
+Initially developed alongside employment at BuildOps.
 
-### Movley - Software Engineer
-**March 2023 - December 2023** | Remote
+### BuildOps — Software Engineer / Technical Lead
+**January 2024 – August 2025 | Remote, US**
 
-First engineer hired to build and improve the product across backend and frontend.
+B2B SaaS platform for commercial contractors, working across Growth and CRM+ initiatives.
 
-- Shipped product features while raising backend and frontend quality.
-- Improved test coverage around business-critical logic.
-- Stabilized the codebase through refactoring and clearer engineering practices.
-- Worked closely with product needs in a small startup team.
+- Owned BuildOps Growth as its solo engineer, taking the initiative from ambiguous requirements through architecture, implementation, and launch.
+- Built a map-based lead discovery product combining property, permit, licensing, and geolocation datasets to help commercial contractors identify business opportunities.
+- Transformed large, fragmented datasets into customer-facing discovery and exploration workflows for business development teams.
+- Transitioned into technical leadership for CRM+, responsible for architecture, technical direction, engineering coordination, and product decisions.
+- Connected lead discovery capabilities with CRM workflows, accounts, sales activities, and opportunity management across the BuildOps platform.
 
-### Broadly - Senior Full-Stack Software Engineer
-**January 2017 - April 2021** | Remote
+**Focus:** TypeScript, React, Node.js, geospatial data, SaaS architecture, CRM, data-intensive applications.
 
-SaaS product used by local businesses to manage customer communication, reputation, and online presence.
+### Movley — Software Engineer
+**March 2023 – December 2023 | Remote, US**
 
-- Built backend services with Node.js, Express, MongoDB, Redis, and GraphQL.
-- Shipped frontend features with React, Redux, and Apollo.
-- Worked on mobile experiences using Cordova / PhoneGap.
-- Collaborated with product, design, and engineering to ship customer-facing features and improve product reliability.
+First engineering hire at an early-stage startup.
 
-### Auth0 - Software Engineer
-**July 2016 - January 2017** | Remote
+- Built and shipped full-stack product features while improving the existing application's architecture and maintainability.
+- Expanded automated test coverage around business-critical workflows to improve reliability and reduce regression risk.
+- Refactored backend and frontend systems to address technical debt and improve codebase stability.
+- Worked within a small startup team, balancing customer-facing product development with engineering quality.
 
-Internal tools, automation, developer experience, release processes, and engineering quality.
+**Stack:** TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, TypeORM, Zod, SWR, Jest, Cypress, Material UI.
 
-- Built tools and automation to reduce friction in development, deployment, and maintenance workflows.
-- Improved local development environments and deployment processes.
-- Added automation for code review visibility, testing reports, and quality workflows.
-- Supported release management and engineering best practices across teams.
+### Broadly — Senior Full-Stack Software Engineer
+**January 2017 – April 2021 | Remote, US**
 
-### Bravi Software - Senior Full-Stack Software Engineer
-**May 2015 - July 2016** | Florianópolis, Brazil
+B2B SaaS platform helping local businesses manage customer communication, reputation, and online presence.
 
-Architecture and development of multiple products using service-oriented architecture, microservices, Docker, and TDD.
+- Developed backend services and APIs supporting customer communication and reputation management workflows.
+- Built customer-facing React applications using Redux, Apollo, and GraphQL.
+- Developed cross-platform mobile capabilities using Cordova and PhoneGap.
+- Collaborated with product, design, and engineering teams to deliver features, troubleshoot production issues, and improve application reliability.
 
-- Designed and implemented microservices with scalability and multi-tenant support.
-- Built backend and frontend systems for products including Bravi News, Bravi Quiz, and Prisma.
-- Created a real-time game state machine for a quiz application.
-- Built import and data-processing pipelines for a student prediction system.
+**Stack:** Node.js, Express, React, GraphQL, Apollo, Redux, MongoDB, Redis, Puppeteer, Cordova, PhoneGap.
 
-## Earlier Experience
+### Auth0 — Software Engineer
+**July 2016 – January 2017 | Remote**
 
-**CONRAD CAINE GmbH - CWO / Head of Backend Team** | March 2008 - April 2015 | Brazil / Remote  
-Started as a developer and grew into backend leadership across 50+ shipped apps, websites, and platforms: architecture, estimation, hiring, team coordination, and delivery. Highlights: a betting-odds platform with a custom multi-process scraping framework, a distributed media-conversion pipeline that synced Siemens sales presentations to mobile worldwide, and real-time dashboards and marketing platforms for large brands. Stack included PHP, Node.js, Ruby, Python, MySQL, PostgreSQL.
+Developer experience, internal tooling, engineering productivity, and release automation.
 
-**Freelance / Consulting - Software Engineer** | 2014 - 2016 | Remote  
-Selected work: online exam proctoring platform using face recognition (OpenCV) and screen analysis; real-time vehicle tracking platform with WebRTC push-to-talk; multi-tenant parking CMS with Stripe and gate-hardware integrations.
+- Built internal tools and automation to streamline development, deployment, and maintenance workflows.
+- Improved local development environments and release processes to reduce engineering friction.
+- Implemented automation for code review visibility, testing reports, and engineering quality.
+- Supported engineering practices and release management across teams.
 
-**Cake Development Corporation - Lead Developer** | February 2013 - September 2013 | Remote  
-CakePHP specialist for the company behind the framework: reviewed customer codebases, refactored legacy applications, built plugins and CMS systems, and designed an API protocol translator (SOAP to REST).
+**Stack:** Node.js, React, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Jenkins, RabbitMQ, Elasticsearch, Traefik, ChatOps.
 
-**Snapwire Innovations - Software Engineer** | September 2013 - August 2014 | Remote  
-Parking platform: real-time dashboards for vehicle zones, TCP communication with gate barriers, and mobile apps for parking customers.
+### Bravi Software — Senior Full-Stack Software Engineer
+**May 2015 – July 2016 | Florianópolis, Brazil**
 
-**Localhost TI / WV/Três - Software Engineer** | 2005 - 2008 | Brazil  
-20+ websites and custom multi-tenant CMS platforms for local businesses using PHP, CakePHP, JavaScript, and MySQL.
+- Designed and implemented multi-tenant microservices using service-oriented architecture, Docker, and test-driven development.
+- Built backend and frontend systems for multiple products, including Bravi News, Bravi Quiz, and Prisma.
+- Developed a real-time game state machine for an interactive quiz application.
+- Built data ingestion and processing pipelines supporting a student prediction system.
+
+**Stack:** Node.js, JavaScript, React, PostgreSQL, MongoDB, Redis, RabbitMQ, Elasticsearch, Docker, Jenkins, TDD.
+
+### CONRAD CAINE GmbH — CWO / Head of Backend Team
+**March 2008 – April 2015 | Brazil / Remote**
+
+Progressed from software developer to backend engineering leadership, contributing to more than 50 shipped applications, websites, and platforms.
+
+- Led backend architecture, technical planning, estimation, hiring support, team coordination, and software delivery across multiple projects.
+- Designed and implemented a custom multi-process scraping framework for a betting-odds platform.
+- Built a distributed media-conversion and synchronization pipeline supporting Siemens sales presentations on mobile devices worldwide.
+- Developed real-time dashboards, marketing platforms, crawlers, CMS products, and customer-facing web and mobile applications.
+- Introduced internal tooling, ChatOps, deployment automation, and engineering practices to improve development workflows.
+
+**Stack:** PHP, CakePHP, Node.js, JavaScript, Ruby, Rails, Python, Flask, MySQL, PostgreSQL, Drupal, Symfony, Zend.
+
+### Freelance / Consulting — Software Engineer
+**2014 – 2016 | Remote**
+
+Selected projects:
+
+- Built an online exam proctoring platform incorporating OpenCV facial recognition and screen analysis.
+- Developed a real-time vehicle tracking platform with WebRTC push-to-talk communication.
+- Built a multi-tenant parking management system integrating Stripe payments and physical gate hardware.
+
+### Cake Development Corporation — Lead Developer
+**February 2013 – September 2013 | Remote**
+
+Worked as a CakePHP specialist for the company behind the framework.
+
+- Reviewed customer codebases, refactored legacy applications, and developed framework extensions and plugins.
+- Built CMS functionality and third-party API integrations.
+- Designed an API protocol translator connecting SOAP and REST services.
+
+**Stack:** PHP, CakePHP, REST, SOAP, MySQL.
+
+### Snapwire Innovations — Software Engineer
+**September 2013 – August 2014 | Remote**
+
+- Built backend and frontend capabilities for a connected parking management platform.
+- Developed real-time dashboards for vehicle monitoring and parking zones.
+- Implemented TCP communication with physical gate barriers and customer-facing mobile applications.
+
+### Localhost TI / WV/Três — Software Engineer
+**2005 – 2008 | Brazil**
+
+- Built more than 20 websites and custom multi-tenant CMS platforms for local businesses.
+- Developed backend systems, database architectures, and customer-facing web applications.
+
+**Stack:** PHP, CakePHP, JavaScript, MySQL.
 
 ## Entrepreneurship
 
-**Matear - Co-Founder** | December 2021 - Present | Florianópolis, Brazil  
-Physical and online yerba mate retail business in Canasvieiras, Florianópolis. Direct experience with customers, commerce, inventory, local marketing, and day-to-day operations. Day-to-day operations are run by co-founder (spouse); role is cofounder with close product and business perspective.
+### Matear — Co-Founder
+**December 2021 – Present | Florianópolis, Brazil**
+
+Co-founded a physical and online yerba mate retail business, gaining firsthand experience in customer relationships, commerce, inventory, marketing, and business operations.
+Day-to-day operations are managed by my co-founder.
 
 ## Education
+**Degree — Analysis and Development of Software**  
+Faculdade de Tecnologia Senac | 2005 – 2007
 
-- Postgraduate Degree, Project Management - Faculdade de Tecnologia Senac | 2008 - 2009
-- Degree, Analysis and Development of Software - Faculdade de Tecnologia Senac | 2005 - 2007
-- Agriculture Technician, Agribusiness - CAVG - Conjunto Agrotécnico Visconde da Graça | 2001 - 2004
+**Agriculture Technician — Agribusiness**  
+Conjunto Agrotécnico Visconde da Graça | 2001 – 2004
 
 ## Languages
 
-Portuguese: Native | English: Full professional
+- Portuguese — Native
+- English — Full professional proficiency
